@@ -1,0 +1,57 @@
+# Raw audio datasets (do not commit due to size & copyright)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.opus
+
+# Extracted spectrograms & large array/data caches
+*.npy
+*.npz
+*.h5
+*.hdf5
+data/
+dataset/
+datasets/
+raw_audio/
+mel_spectrograms/
+metadata.csv
+
+# Model checkpoints & weights (upload to GitHub Releases or Hugging Face Hub)
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+checkpoints/
+weights/
+
+# Credentials & secrets
+kaggle.json
+.env
+.env.*
+credentials.json
+token.json
+
+# Python environments & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter, testing, IDE & OS clutter
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
